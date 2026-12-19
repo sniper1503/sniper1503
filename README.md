@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**sniper1503/sniper1503** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Олег Кифоренко
+Студент МИРЭА по направлению «Информационно-аналитические системы безопасности». Развиваюсь в направлении SOC L1 и мониторинга событий информационной безопасности.
+## Учебный фокус
+- анализ логов и первичный триаж алертов;
+- Windows Event Log, Sysmon, PowerShell и Linux-журналы;
+- SIEM-подходы, Wazuh, ELK Stack и Suricata;
+- корреляция событий и документирование результатов;
+- сопоставление учебных сценариев с MITRE ATT&CK.
+## Портфолио
+- [Учебная SOC-лаборатория](https://github.com/sniper1503/soc-home-lab) — обезличенные кейсы, read-only триаж Event ID 4625 и примеры логики детектирования.
+Все материалы в профиле — учебная практика. Репозитории не содержат коммерческих данных, секретов, реальных персональных данных или вредоносных образцов.
+## Контакты
+- GitHub: [@sniper1503](https://github.com/sniper1503)
+- Резюме: [hh.ru](https://hh.ru/resume/43c8903eff10b5af2f0039ed1f384247546769)
